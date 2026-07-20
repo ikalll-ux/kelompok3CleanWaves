@@ -1,0 +1,80 @@
+    <!-- SECTION: LAYANAN -->
+    <div id="layanan" class="page-section py-16 px-6 max-w-7xl mx-auto">
+        <h2 class="text-3xl font-light text-center text-slate-900 mb-12">Layanan <span class="font-medium text-sky-600">Terbaik Kami</span></h2>
+        <div class="grid md:grid-cols-3 gap-6">
+            <div onclick="navigateTo('layanan-kiloan')" class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all cursor-pointer">
+                <div class="text-sky-600 text-2xl mb-4">🧺</div>
+                <h3 class="text-lg font-medium mb-2">Cuci Lipat Kiloan</h3>
+                <p class="text-slate-500 text-sm">Solusi hemat sehari-hari untuk pakaian kasual. Bersih, wangi, rapi dilipat.</p>
+            </div>
+            <div onclick="navigateTo('layanan-satuan')" class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all cursor-pointer">
+                <div class="text-sky-600 text-2xl mb-4">👔</div>
+                <h3 class="text-lg font-medium mb-2">Cuci Satuan Premium</h3>
+                <p class="text-slate-500 text-sm">Perlakuan khusus untuk kemeja, jas, gaun, dan pakaian formal kesayangan Anda.</p>
+            </div>
+            <div onclick="navigateTo('layanan-express')" class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-md transition-all cursor-pointer">
+                <div class="text-sky-600 text-2xl mb-4">⚡</div>
+                <h3 class="text-lg font-medium mb-2">Layanan Express (6 Jam)</h3>
+                <p class="text-slate-500 text-sm">Butuh cepat? Kami selesaikan cucian Anda hanya dalam hitungan jam.</p>
+            </div>
+        </div>
+        <div class="mt-8 text-center">
+            <button onclick="navigateTo('layanan-karpet')" class="text-sm font-medium text-sky-600 hover:underline cursor-pointer">Lihat Layanan Khusus (Karpet, Sepatu, dll) →</button>
+        </div>
+    </div>
+
+    <!-- SUB-LAYANAN PAGES -->
+    <div id="layanan-kiloan" class="page-section py-16 px-6 max-w-3xl mx-auto">
+        <button onclick="navigateTo('layanan')" class="text-xs text-sky-600 font-medium mb-4 inline-block cursor-pointer">← Kembali ke Layanan</button>
+        <h2 class="text-3xl font-medium text-slate-900 mb-4">Cuci Kiloan Premium</h2>
+        <p class="text-slate-600 mb-6">Layanan penanganan pakaian harian dengan jaminan higienis tinggi. Satu mesin cuci hanya didedikasikan untuk satu pelanggan (tidak dicampur).</p>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 space-y-4 shadow-sm">
+            <h3 class="font-semibold text-slate-800">Apa saja yang didapat?</h3>
+            <ul class="space-y-2 text-sm text-slate-600 list-disc list-inside">
+                <li>Pemisahan pakaian berwarna dan putih.</li>
+                <li>Detergen cair ramah lingkungan bermutu tinggi.</li>
+                <li>Setrika uap anti gosong.</li>
+                <li>Packing plastik tersegel rapi.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="layanan-satuan" class="page-section py-16 px-6 max-w-3xl mx-auto">
+        <button onclick="navigateTo('layanan')" class="text-xs text-sky-600 font-medium mb-4 inline-block cursor-pointer">← Kembali ke Layanan</button>
+        <h2 class="text-3xl font-medium text-slate-900 mb-4">Cuci Satuan Exquisite</h2>
+        <p class="text-slate-600 mb-6">Didesain khusus untuk pakaian yang membutuhkan teknik pembersihan spesifik seperti Dry Cleaning atau Wet Cleaning terkontrol.</p>
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 space-y-4 shadow-sm">
+            <h3 class="font-semibold text-slate-800">Kategori Pakaian Didukung:</h3>
+            <div class="grid grid-cols-2 gap-3 text-sm text-slate-600">
+                <div class="p-3 bg-slate-50 rounded-xl">👔 Jas & Tuxedo</div>
+                <div class="p-3 bg-slate-50 rounded-xl">👗 Kebaya & Gown</div>
+                <div class="p-3 bg-slate-50 rounded-xl">🧥 Jaket Kulit / Suede</div>
+                <div class="p-3 bg-slate-50 rounded-xl">🧣 Kain Sutra / Batik</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="layanan-express" class="page-section py-16 px-6 max-w-3xl mx-auto">
+        <button onclick="navigateTo('layanan')" class="text-xs text-sky-600 font-medium mb-4 inline-block cursor-pointer">← Kembali ke Layanan</button>
+        <h2 class="text-3xl font-medium text-slate-900 mb-4">⚡ Flash Express Service</h2>
+        <p class="text-slate-600 mb-6">Waktu Anda sangat berharga. Melalui sistem jalur cepat, pakaian kotor Anda siap digunakan kembali dalam waktu 6 Jam saja semenjak penjemputan.</p>
+        <div class="bg-sky-50 border border-sky-100 p-6 rounded-2xl">
+            <p class="text-sm text-sky-800 font-medium">Syarat & Ketentuan Express:</p>
+            <p class="text-xs text-sky-600 mt-1">Maksimal muatan 10 kg per order dan konfirmasi penjemputan dilakukan sebelum jam 12:00 WIB siang.</p>
+        </div>
+    </div>
+
+    <div id="layanan-karpet" class="page-section py-16 px-6 max-w-3xl mx-auto">
+        <button onclick="navigateTo('layanan')" class="text-xs text-sky-600 font-medium mb-4 inline-block cursor-pointer">← Kembali</button>
+        <h2 class="text-3xl font-medium text-slate-900 mb-4">Layanan Cuci Perlengkapan Rumah & Sepatu</h2>
+        <div class="space-y-4 mt-6">
+            <div class="bg-white p-5 rounded-xl border border-slate-100">
+                <h4 class="font-medium text-slate-800">🧼 Deep Clean Sepatu & Tas</h4>
+                <p class="text-xs text-slate-500 mt-1">Sistem cuci manual detail tinggi disesuaikan dengan jenis bahan (Kanvas, Nubuck, Kulit).</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl border border-slate-100">
+                <h4 class="font-medium text-slate-800">🏠 Karpet, Gordyn & Bed Cover</h4>
+                <p class="text-xs text-slate-500 mt-1">Pembersihan mikroorganisme, tungau, debu tebal menggunakan ekstraktor vakum daya tinggi.</p>
+            </div>
+        </div>
+    </div>

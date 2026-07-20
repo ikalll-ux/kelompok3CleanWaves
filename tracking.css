@@ -1,0 +1,15 @@
+/* CSS khusus section: tracking.html */
+
+/* Custom Timeline Track Steps Styles */
+.step-active .dot-indicator {
+    background-color: #0284c7 !important; /* sky-600 */
+    box-shadow: 0 0 0 4px rgba(14, 165, 233, 0.3);
+}
+
+.step-active .title-step {
+    color: #0369a1 !important; /* sky-700 */
+}
+
+.step-active .desc-step {
+    color: #475569 !important; /* slate-600 */
+}

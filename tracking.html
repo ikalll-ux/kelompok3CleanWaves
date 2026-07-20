@@ -1,0 +1,74 @@
+    <!-- SECTION: TRACKING STATUS LAUNDRY (DENGAN TAHAPAN REAL-TIME) -->
+    <div id="tracking" class="page-section py-16 px-6 max-w-xl mx-auto">
+        <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm text-center">
+            <span class="text-3xl">📦</span>
+            <h2 class="text-xl font-medium text-slate-900 mt-3 mb-2">Lacak Status Laundry</h2>
+            <p class="text-xs text-slate-500 mb-6">Tidak perlu login. Masukkan nomor struk/tanda terima yang diberikan petugas outlet setelah pakaian Anda ditimbang.</p>
+            
+            <div class="flex flex-col sm:flex-row gap-2 mb-6">
+                <input type="text" id="trackInput" placeholder="Contoh: NOTA-1025" class="w-full text-center px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:border-sky-500 uppercase">
+                <button onclick="checkOrderStatus()" class="bg-sky-600 hover:bg-sky-700 text-white font-medium text-sm px-6 py-3 rounded-xl transition-all cursor-pointer whitespace-nowrap">Periksa Status</button>
+            </div>
+
+            <!-- HASIL LACAK / TRACKING TIMELINE DISPLAY -->
+            <div id="trackingResultBox" class="text-left border-t border-slate-100 pt-6 mt-4 hidden">
+                <div class="bg-sky-50 p-4 rounded-xl border border-sky-100 mb-6">
+                    <div class="grid grid-cols-2 gap-2 text-xs">
+                        <div><span class="text-slate-400">ID Pesanan:</span> <span id="resOrderId" class="font-bold text-slate-800"></span></div>
+                        <div><span class="text-slate-400">Pelanggan:</span> <span id="resOrderNama" class="font-bold text-slate-800"></span></div>
+                        <div class="col-span-2"><span class="text-slate-400">Paket:</span> <span id="resOrderPaket" class="font-medium text-sky-700"></span></div>
+                    </div>
+                </div>
+
+                <p class="text-xs font-semibold text-slate-700 uppercase mb-4">Progres Pengerjaan Pakaian:</p>
+                
+                <!-- Timeline Component Interaktif -->
+                <div class="relative pl-6 space-y-6 border-l border-slate-200 ml-3">
+                    
+                    <!-- Step 1: Masuk Antrian -->
+                    <div id="step-antrian" class="relative">
+                        <div class="dot-indicator absolute -left-[31px] top-1 w-4 h-4 rounded-full border-2 border-white bg-slate-300"></div>
+                        <h4 class="text-xs font-bold text-slate-700 title-step">Masuk Dalam Antrian</h4>
+                        <p id="desc-antrian" class="text-[11px] text-slate-400 desc-step">Pesanan telah diterima outlet dan menunggu giliran proses pencucian.</p>
+                    </div>
+
+                    <!-- Step 2: Proses Pencucian -->
+                    <div id="step-cuci" class="relative">
+                        <div class="dot-indicator absolute -left-[31px] top-1 w-4 h-4 rounded-full border-2 border-white bg-slate-300"></div>
+                        <h4 class="text-xs font-bold text-slate-400 title-step">Proses Pencucian</h4>
+                        <p id="desc-cuci" class="text-[11px] text-slate-400 desc-step">Pakaian sedang dipilah berdasarkan jenis kain/warna dan masuk tahap pencucian higienis.</p>
+                    </div>
+
+                    <!-- Step 3: Proses Setrika Uap -->
+                    <div id="step-setrika" class="relative">
+                        <div class="dot-indicator absolute -left-[31px] top-1 w-4 h-4 rounded-full border-2 border-white bg-slate-300"></div>
+                        <h4 class="text-xs font-bold text-slate-400 title-step">Proses Setrika Uap</h4>
+                        <p id="desc-setrika" class="text-[11px] text-slate-400 desc-step">Tahap pelembutan kain menggunakan sistem uap anti gosong dan sterilisasi anti bakteri.</p>
+                    </div>
+
+                    <!-- Step 4: Siap diantar / diambil -->
+                    <div id="step-siap" class="relative">
+                        <div class="dot-indicator absolute -left-[31px] top-1 w-4 h-4 rounded-full border-2 border-white bg-slate-300"></div>
+                        <h4 class="text-xs font-bold text-slate-400 title-step">Siap Diantar / Diambil</h4>
+                        <p id="desc-siap" class="text-[11px] text-slate-400 desc-step">Pakaian sudah di-packing dengan rapi dalam plastik tersegel wangi dan siap dikirim balik.</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- DEFAULT VIEW INFO TAHAPAN -->
+            <div id="defaultTrackInfo" class="mt-8 text-left border-t border-slate-100 pt-4 text-slate-500">
+                <p class="text-xs font-semibold text-slate-700 uppercase">Daftar Status Regulasi Kami:</p>
+                <div class="mt-2 space-y-2 text-xs">
+                    <div>⚪ Masuk Dalam Antrian</div>
+                    <div>⚪ Proses Pencucian</div>
+                    <div>⚪ Proses Setrika Uap</div>
+                    <div>⚪ Siap Diantar / Diambil</div>
+                </div>
+                <div class="mt-4 p-3 bg-slate-50 rounded-xl border border-slate-100 text-[11px]">
+                    💡 <span class="text-slate-600">Belum punya nomor struk? Ajukan penjemputan lewat <a href="order.html" class="text-sky-600 font-medium hover:underline">Order Sekarang</a>, lalu tunggu petugas outlet menimbang &amp; menerbitkan nomor struk untuk pelacakan.</span>
+                </div>
+            </div>
+            
+        </div>
+    </div>

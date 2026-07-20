@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanWaves Laundry - Premium Service Portal</title>
+    <!-- TailwindCSS CSS & Play CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body class="bg-slate-50 font-sans text-slate-800 antialiased pt-20">
+
+    <!-- Top Navigation Bar -->
+    <nav class="fixed top-0 left-0 right-0 bg-white/70 backdrop-blur-md border-b border-sky-100 z-50">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-4">
+                <span onclick="navigateTo('home')" class="text-xl font-bold text-sky-700 tracking-wide cursor-pointer">CleanWaves.</span>
+                <div class="hidden lg:flex items-center space-x-4 text-xs font-medium text-slate-600 overflow-x-auto max-w-[600px] whitespace-nowrap py-2">
+                    <button onclick="navigateTo('home')" class="hover:text-sky-600 cursor-pointer">Home</button>
+                    <button onclick="navigateTo('layanan')" class="hover:text-sky-600 cursor-pointer">Layanan</button>
+                    <button onclick="navigateTo('harga')" class="hover:text-sky-600 cursor-pointer">Harga</button>
+                    <button onclick="navigateTo('tracking')" class="hover:text-sky-600 cursor-pointer">Lacak</button>
+                    <button onclick="navigateTo('membership')" class="hover:text-sky-600 cursor-pointer">Membership</button>
+                    <button onclick="navigateTo('promo')" class="hover:text-sky-600 cursor-pointer">Promo</button>
+                    <button onclick="navigateTo('karir')" class="hover:text-sky-600 cursor-pointer">Karir</button>
+                    <button onclick="navigateTo('faq')" class="hover:text-sky-600 cursor-pointer">FAQ</button>
+                </div>
+            </div>
+            <div class="flex items-center space-x-3">
+                <a href="order.html" class="bg-sky-600 hover:bg-sky-700 text-white text-xs font-semibold uppercase px-4 py-2 rounded-full shadow-md transition-all">Order Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!--
+        KONTEN SECTION DIMUAT OTOMATIS DI SINI
+        Setiap section (home, layanan, harga, tracking, membership, promo,
+        karir, faq, blog, organisasi, kontak, legal, kemitraan, testimoni)
+        disimpan sebagai file terpisah di dalam folder /partials/ dan
+        di-fetch oleh index.js (lihat fungsi navigateTo & loadPartial)
+        sesuai kebutuhan navigasi, lalu disuntikkan ke dalam <main> ini.
+    -->
+    <main id="sections-container"></main>
+
+    <!-- GLOBAL FOOTER -->
+    <footer class="bg-white border-t border-slate-100 py-12 text-center text-xs text-slate-400 space-y-4">
+        <div class="flex flex-wrap justify-center gap-4 text-slate-500 font-medium mb-4">
+            <button onclick="navigateTo('layanan')" class="hover:text-sky-600 cursor-pointer">Layanan</button>
+            <button onclick="navigateTo('harga')" class="hover:text-sky-600 cursor-pointer">Harga</button>
+            <button onclick="navigateTo('blog')" class="hover:text-sky-600 cursor-pointer">Edukasi Blog</button>
+            <button onclick="navigateTo('organisasi')" class="hover:text-sky-600 cursor-pointer">Manajemen</button>
+            <button onclick="navigateTo('kontak-detail')" class="hover:text-sky-600 cursor-pointer">Kontak</button>
+            <button onclick="navigateTo('lokasi')" class="hover:text-sky-600 cursor-pointer">Lokasi Hub</button>
+            <button onclick="navigateTo('syarat-ketentuan')" class="hover:text-sky-600 cursor-pointer">Syarat Ketentuan</button>
+            <button onclick="navigateTo('kebijakan-privasi')" class="hover:text-sky-600 cursor-pointer">Kebijakan Privasi</button>
+            <button onclick="navigateTo('kemitraan')" class="hover:text-sky-600 cursor-pointer">Franchise Mitra</button>
+            <button onclick="navigateTo('testimoni')" class="hover:text-sky-600 cursor-pointer">Ulasan Pelanggan</button>
+        </div>
+        <p>&copy; 2026 CleanWaves Laundry. All rights reserved. &middot; <a href="admin.html" class="hover:text-sky-600">Login Staf/Admin</a></p>
+    </footer>
+
+    <!-- CORE LOGIC JAVASCRIPT -->
+    <script src="index.js"></script>
+</body>
+</html>
